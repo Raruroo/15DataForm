@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\15DataForm\15DataForm\bin\Debug\15DataForm.exe.config
+C:\Users\user\source\repos\15DataForm\15DataForm\bin\Debug\15DataForm.exe
+C:\Users\user\source\repos\15DataForm\15DataForm\bin\Debug\15DataForm.pdb
+C:\Users\user\source\repos\15DataForm\15DataForm\obj\Debug\15DataForm.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\15DataForm\15DataForm\obj\Debug\_15DataForm.Form1.resources
+C:\Users\user\source\repos\15DataForm\15DataForm\obj\Debug\_15DataForm.Properties.Resources.resources
+C:\Users\user\source\repos\15DataForm\15DataForm\obj\Debug\15DataForm.csproj.GenerateResource.cache
+C:\Users\user\source\repos\15DataForm\15DataForm\obj\Debug\15DataForm.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\15DataForm\15DataForm\obj\Debug\15DataForm.exe
+C:\Users\user\source\repos\15DataForm\15DataForm\obj\Debug\15DataForm.pdb
+C:\Users\user\source\repos\15DataForm\15DataForm\obj\Debug\15DataForm.exe.config
